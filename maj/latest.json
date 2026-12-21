@@ -1,17 +1,18 @@
 {
-  "version": "0.7.7",
+  "version": "0.7.8",
   "date": "2026-12-21",
-  "notes": "Interface : rayons, espacements et hauteurs de boutons uniformisés.",
+  "notes": "Interface : toutes les commandes à la même hauteur et aux mêmes angles, cibles tactiles 44 px sur iPad.",
   "patch": {
     "from": [
       "0.7.2",
       "0.7.3",
       "0.7.4",
       "0.7.5",
-      "0.7.6"
+      "0.7.6",
+      "0.7.7"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.7.7-patch.zip",
-    "sha256": "5e7d3dd71d7d3323a75db8c367bc337710d05e60436263600e6020cbf3b3e790",
-    "size": 557956
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.7.8-patch.zip",
+    "sha256": "ab09f28bba90af2c4c4174203b35d9f9dec6f817f4b58a4f6fce6e497621a0ec",
+    "size": 558010
   }
 }
