@@ -1,15 +1,16 @@
 {
-  "version": "0.7.5",
+  "version": "0.7.6",
   "date": "2026-12-21",
-  "notes": "L'appli se rouvre toute seule après « Redémarrer maintenant ». Conversion vers la Wing : effets et retours ajoutés (à tester sur console).",
+  "notes": "Conversion : égaliseurs graphiques repris vers la Wing, inserts externes USB entre DM7 et Wing (à tester sur console).",
   "patch": {
     "from": [
       "0.7.2",
       "0.7.3",
-      "0.7.4"
+      "0.7.4",
+      "0.7.5"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.7.5-patch.zip",
-    "sha256": "bee72f4585f6cc9dfb02593c5c3ec0b1f0d7af31a5e3753cf4583faddd4be3f3",
-    "size": 551529
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.7.6-patch.zip",
+    "sha256": "271f9e60203a7330a99a62fc8518a3cf1462331fcbd2ef23f76971b330b8bd72",
+    "size": 556849
   }
 }
