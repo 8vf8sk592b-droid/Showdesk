@@ -1,16 +1,17 @@
 {
-  "version": "0.7.6",
+  "version": "0.7.7",
   "date": "2026-12-21",
-  "notes": "Conversion : égaliseurs graphiques repris vers la Wing, inserts externes USB entre DM7 et Wing (à tester sur console).",
+  "notes": "Interface : rayons, espacements et hauteurs de boutons uniformisés.",
   "patch": {
     "from": [
       "0.7.2",
       "0.7.3",
       "0.7.4",
-      "0.7.5"
+      "0.7.5",
+      "0.7.6"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.7.6-patch.zip",
-    "sha256": "271f9e60203a7330a99a62fc8518a3cf1462331fcbd2ef23f76971b330b8bd72",
-    "size": 556849
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.7.7-patch.zip",
+    "sha256": "5e7d3dd71d7d3323a75db8c367bc337710d05e60436263600e6020cbf3b3e790",
+    "size": 557956
   }
 }
