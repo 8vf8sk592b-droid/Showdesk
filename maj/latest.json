@@ -1,13 +1,5 @@
 {
-  "version": "0.7.3",
+  "version": "0.7.4",
   "date": "2026-12-21",
-  "notes": "Le nom Showdesk revient partout. Mises à jour cherchées seulement à l'ouverture. Polices et numéro de version (en bas de Paramètres) rétablis.",
-  "patch": {
-    "from": [
-      "0.7.2"
-    ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.7.3-patch.zip",
-    "sha256": "5567bb711d06eb49b43daadf98da3699c7b68e44a7aba50e4b0dcf0550c5b8c5",
-    "size": 293747
-  }
+  "notes": "Fenêtres : bouton × rond qui ne recouvre plus le titre, Échap ferme les fenêtres. Fiches : lecture OCR d'un patch en image, nouvel essai après un 503 de Gemini. Conversion : effets DM7 vers X32, SD8, compresseurs et voies déliées vers X32, DiGiCo SD8 et SD11 à tester (rien ouvert dans un logiciel DiGiCo)."
 }
