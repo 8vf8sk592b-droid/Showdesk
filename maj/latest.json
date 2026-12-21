@@ -1,14 +1,15 @@
 {
-  "version": "0.7.4",
+  "version": "0.7.5",
   "date": "2026-12-21",
-  "notes": "Fenêtres : bouton × rond qui ne recouvre plus le titre, Échap ferme les fenêtres. Fiches : lecture OCR d'un patch en image, nouvel essai après un 503 de Gemini. Conversion : effets DM7 vers X32, SD8, compresseurs et voies déliées vers X32, DiGiCo SD8 et SD11 à tester (rien ouvert dans un logiciel DiGiCo).",
+  "notes": "L'appli se rouvre toute seule après « Redémarrer maintenant ». Conversion vers la Wing : effets et retours ajoutés (à tester sur console).",
   "patch": {
     "from": [
       "0.7.2",
-      "0.7.3"
+      "0.7.3",
+      "0.7.4"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.7.4-patch.zip",
-    "sha256": "288d3362943939da7d32829ac5ed53cc05e267d2ed7d4d07c378ebfce57bfb04",
-    "size": 549137
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.7.5-patch.zip",
+    "sha256": "bee72f4585f6cc9dfb02593c5c3ec0b1f0d7af31a5e3753cf4583faddd4be3f3",
+    "size": 551529
   }
 }
