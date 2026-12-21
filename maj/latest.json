@@ -1,5 +1,13 @@
 {
-  "version": "0.7.2",
+  "version": "0.7.3",
   "date": "2026-12-21",
-  "notes": "Showdesk se met à jour tout seul à l'ouverture."
+  "notes": "Le nom Showdesk revient partout. Mises à jour cherchées seulement à l'ouverture. Polices et numéro de version (en bas de Paramètres) rétablis.",
+  "patch": {
+    "from": [
+      "0.7.2"
+    ],
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.7.3-patch.zip",
+    "sha256": "5567bb711d06eb49b43daadf98da3699c7b68e44a7aba50e4b0dcf0550c5b8c5",
+    "size": 293747
+  }
 }
