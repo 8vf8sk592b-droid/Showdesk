@@ -1,7 +1,7 @@
 {
-  "version": "0.7.8",
-  "date": "2026-12-21",
-  "notes": "Interface : toutes les commandes à la même hauteur et aux mêmes angles, cibles tactiles 44 px sur iPad.",
+  "version": "0.7.9",
+  "date": "2026-12-22",
+  "notes": "Travail à plusieurs : patch partagé en direct sans écrasement, session sur le réseau avec mot de passe, équipe et messages, fiches techniques partagées.",
   "patch": {
     "from": [
       "0.7.2",
@@ -9,10 +9,11 @@
       "0.7.4",
       "0.7.5",
       "0.7.6",
-      "0.7.7"
+      "0.7.7",
+      "0.7.8"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.7.8-patch.zip",
-    "sha256": "ab09f28bba90af2c4c4174203b35d9f9dec6f817f4b58a4f6fce6e497621a0ec",
-    "size": 558010
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.7.9-patch.zip",
+    "sha256": "15d4e8d9fc7f79c9c96fa76b6763c44e1cfbab2b43b9649b11881d3e021b0e6c",
+    "size": 591219
   }
 }
