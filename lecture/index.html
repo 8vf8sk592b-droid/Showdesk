@@ -1,4 +1,4 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Patch en lecture</title>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Patch en lecture</title>
 <style>
 :root{--bg:#ecedee;--panel:#fff;--line:#d2d4d8;--txt:#1c1d20;--dim:#5b5f67;--acc:#17824a;--new:#ddf3e6;--chg:#fbf0dc;color-scheme:light}
 *{box-sizing:border-box}body{margin:0;font:15px/1.4 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--txt)}
@@ -46,6 +46,6 @@ tr.n td{background:var(--new)}tr.c td{background:var(--chg)}.x{font-size:13px;co
     } catch { $('st').className = 'off'; $('st').textContent = 'Hors ligne : dernière version affichée'; }
     setTimeout(tick, 3000);
   }
-  window.Reader = { start: tick }; if (!window.__DEMO) tick();
+  window.Reader = { start: tick }; if (!token && !window.__readerGet) { $('st').textContent = ''; $('m').innerHTML = '<p class="empty">Ouvre le lien complet reçu (avec le code à la fin).</p>'; } else tick();
 })();
 </script></body></html>
