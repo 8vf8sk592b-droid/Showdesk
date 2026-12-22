@@ -1,7 +1,7 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "date": "2026-12-22",
-  "notes": "Sessions : créer ou rejoindre depuis l'accueil, quitter à tout moment (retour à sa propre appli), fermeture par l'hôte.",
+  "notes": "Spectacles : ouverture sur Nouveau spectacle + récents, tout sur le Mac sans compte, bouton Partager (équipe et lien de lecture, à brancher), Préparation en clair, thème Pro audio.",
   "patch": {
     "from": [
       "0.7.2",
@@ -11,10 +11,11 @@
       "0.7.6",
       "0.7.7",
       "0.7.8",
-      "0.7.9"
+      "0.7.9",
+      "0.8.0"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.8.0-patch.zip",
-    "sha256": "f94d82f994a8570899421a993db41bb0ee7aca64f8f7f82c916ef24cfeff2fc8",
-    "size": 600079
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.9.0-patch.zip",
+    "sha256": "02cd60dd4e2c48e3306d7548d803be06d2e3df2853f5759358f0f8d17d6bfc44",
+    "size": 614369
   }
 }
