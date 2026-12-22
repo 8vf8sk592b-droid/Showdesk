@@ -1,7 +1,7 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "date": "2026-12-22",
-  "notes": "Spectacles : ouverture sur Nouveau spectacle + récents, tout sur le Mac sans compte, bouton Partager (équipe et lien de lecture, à brancher), Préparation en clair, thème Pro audio.",
+  "notes": "Serveur de partage préréglé (rien à coller), bouton Fermer du spectacle corrigé.",
   "patch": {
     "from": [
       "0.7.2",
@@ -12,10 +12,11 @@
       "0.7.7",
       "0.7.8",
       "0.7.9",
-      "0.8.0"
+      "0.8.0",
+      "0.9.0"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.9.0-patch.zip",
-    "sha256": "02cd60dd4e2c48e3306d7548d803be06d2e3df2853f5759358f0f8d17d6bfc44",
-    "size": 614369
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.9.1-patch.zip",
+    "sha256": "876bde216c7028a34353b8a4ced8400af013bcabdb5d4f711ebbd4f5928b0ff5",
+    "size": 614708
   }
 }
