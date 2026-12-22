@@ -1,7 +1,7 @@
 {
-  "version": "0.9.3",
+  "version": "0.10.0",
   "date": "2026-12-22",
-  "notes": "Adresse courte de la page de lecture, QR code du lien, message sans code.",
+  "notes": "Partage par e-mail, carnet de membres, historique, messagerie, plan de scène, onglets Entrées/Sorties, accueil et paramètres refaits.",
   "patch": {
     "from": [
       "0.7.2",
@@ -15,10 +15,11 @@
       "0.8.0",
       "0.9.0",
       "0.9.1",
-      "0.9.2"
+      "0.9.2",
+      "0.9.3"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.9.3-patch.zip",
-    "sha256": "b5e47258721dd188472e87f3a07d6c5f5a3643b7aca1dd7676fa7a7344f85882",
-    "size": 615051
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.10.0-patch.zip",
+    "sha256": "f245910f6159b8015931fbcb19645b96b742c2e32a192e841c3a35f0ecfc881f",
+    "size": 660287
   }
 }
