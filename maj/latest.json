@@ -1,7 +1,7 @@
 {
-  "version": "0.11.1",
+  "version": "0.12.0",
   "date": "2026-12-23",
-  "notes": "Menu du spectacle à gauche, accueil pleine largeur, points d'EQ sur la courbe, détail d'une voie et banques de 16, ligne « + Ajouter une ligne » dans le Patch, Importer / Exporter clarifiés, Paramètres « Affichage » et aide pour la clé IA, lien « Signaler un problème ».",
+  "notes": "Micros et 48V, pastilles de couleur, DCA par tranche, plan de scène imprimable, conversion de showfile, timer, moniteur à personnaliser, réglages de tranche réparés",
   "patch": {
     "from": [
       "0.7.2",
@@ -19,10 +19,11 @@
       "0.9.3",
       "0.10.0",
       "0.10.1",
-      "0.11.0"
+      "0.11.0",
+      "0.11.1"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.11.1-patch.zip",
-    "sha256": "1df387ce5cf08dd24908fc0063d45f7bf84747a1591dc751edf8a0e9eeca2cff",
-    "size": 935670
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.12.0-patch.zip",
+    "sha256": "6a17c001fcb81e8acb5e786b15e24cf0cc40a2b4c39354669374dea57cdb810c",
+    "size": 972569
   }
 }
