@@ -1,7 +1,7 @@
 {
-  "version": "0.10.1",
+  "version": "0.11.0",
   "date": "2026-12-23",
-  "notes": "Partie en ligne cachée par défaut, Patch sans colonne Nom console, Paramètres réorganisés, vocabulaire appareil.",
+  "notes": "Nouvelle interface sombre (accueil en bandes de console, Patch en une barre, détail de ligne, aides sous « ? »), écran Fiches fusionné dans le Patch, LiveProfessor en OSC direct sans Companion, GO sécurisé (annulé / non confirmé).",
   "patch": {
     "from": [
       "0.7.2",
@@ -17,10 +17,11 @@
       "0.9.1",
       "0.9.2",
       "0.9.3",
-      "0.10.0"
+      "0.10.0",
+      "0.10.1"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.10.1-patch.zip",
-    "sha256": "bc37fd1e6f6220e2de7e3382430b200fb99fb0547e1327de36dc4a0067b6b438",
-    "size": 705090
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.11.0-patch.zip",
+    "sha256": "d04d63a78f2c3eeea725db7eb7770e74573ee6a3d0d96103d44c8fb4c88ed64c",
+    "size": 900094
   }
 }
