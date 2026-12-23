@@ -1,7 +1,7 @@
 {
-  "version": "0.11.0",
+  "version": "0.11.1",
   "date": "2026-12-23",
-  "notes": "Nouvelle interface sombre (accueil en bandes de console, Patch en une barre, détail de ligne, aides sous « ? »), écran Fiches fusionné dans le Patch, LiveProfessor en OSC direct sans Companion, GO sécurisé (annulé / non confirmé).",
+  "notes": "Menu du spectacle à gauche, accueil pleine largeur, points d'EQ sur la courbe, détail d'une voie et banques de 16, ligne « + Ajouter une ligne » dans le Patch, Importer / Exporter clarifiés, Paramètres « Affichage » et aide pour la clé IA, lien « Signaler un problème ».",
   "patch": {
     "from": [
       "0.7.2",
@@ -18,10 +18,11 @@
       "0.9.2",
       "0.9.3",
       "0.10.0",
-      "0.10.1"
+      "0.10.1",
+      "0.11.0"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.11.0-patch.zip",
-    "sha256": "d04d63a78f2c3eeea725db7eb7770e74573ee6a3d0d96103d44c8fb4c88ed64c",
-    "size": 900094
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.11.1-patch.zip",
+    "sha256": "1df387ce5cf08dd24908fc0063d45f7bf84747a1591dc751edf8a0e9eeca2cff",
+    "size": 935670
   }
 }
