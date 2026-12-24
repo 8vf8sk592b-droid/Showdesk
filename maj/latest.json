@@ -1,7 +1,7 @@
 {
-  "version": "0.13.1",
+  "version": "0.13.2",
   "date": "2026-12-24",
-  "notes": "Menu : Préparation avant Spectacle, Nouveau show, Shows récents déroulant. Panneau Show : lecteur seul, crayon. Console : numéro de tranche cliquable, faders à taille fixe, double clic sur un point d'EQ pour le réinitialiser. Petits correctifs QLab et Patch.",
+  "notes": "Console : tranches de même largeur, curseurs d'envoi collés à gauche à −∞. Show : boutons du lecteur de musique qui tiennent dans une case étroite, plus de bouton Ajouter (choisir un type l'ajoute).",
   "patch": {
     "from": [
       "0.7.2",
@@ -22,10 +22,11 @@
       "0.11.0",
       "0.11.1",
       "0.12.0",
-      "0.13.0"
+      "0.13.0",
+      "0.13.1"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.1-patch.zip",
-    "sha256": "52ec78ffced3d7de1cf26ba54c7e6c0af28ea4293bc3c676467582cd2b24392b",
-    "size": 983631
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.2-patch.zip",
+    "sha256": "46f1d3af95f80f4a47510f14b8d79d6a4be7de697a1697c258cef2416c363592",
+    "size": 984015
   }
 }
