@@ -1,7 +1,7 @@
 {
-  "version": "0.13.2",
+  "version": "0.13.3",
   "date": "2026-12-24",
-  "notes": "Console : tranches de même largeur, curseurs d'envoi collés à gauche à −∞. Show : boutons du lecteur de musique qui tiennent dans une case étroite, plus de bouton Ajouter (choisir un type l'ajoute).",
+  "notes": "Ajouter une case : galerie par sections avec aperçus. Musique : lecteur, listes et fondus séparés (durée des fondus dans Paramètres). Page Show : crayon, menu des pages enregistrées, colonnes retirées. Corrections : ajout BetterTouchTool, numéro des boutons LiveProfessor, icônes.",
   "patch": {
     "from": [
       "0.7.2",
@@ -23,10 +23,11 @@
       "0.11.1",
       "0.12.0",
       "0.13.0",
-      "0.13.1"
+      "0.13.1",
+      "0.13.2"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.2-patch.zip",
-    "sha256": "46f1d3af95f80f4a47510f14b8d79d6a4be7de697a1697c258cef2416c363592",
-    "size": 984015
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.3-patch.zip",
+    "sha256": "bf84e06a7b678a2146a0bf45bfb3b6fca54847674858b8654f0e6a8b0fc8cab9",
+    "size": 996102
   }
 }
