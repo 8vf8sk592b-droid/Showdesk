@@ -1,7 +1,7 @@
 {
-  "version": "0.13.0",
+  "version": "0.13.1",
   "date": "2026-12-24",
-  "notes": "Passer d'un spectacle à l'autre depuis le menu. Bouton Préparation / Spectacle retiré. BetterTouchTool se règle dans Paramètres, ses boutons s'ajoutent dans Show. Meilleure lisibilité (contrastes) et textes harmonisés.",
+  "notes": "Menu : Préparation avant Spectacle, Nouveau show, Shows récents déroulant. Panneau Show : lecteur seul, crayon. Console : numéro de tranche cliquable, faders à taille fixe, double clic sur un point d'EQ pour le réinitialiser. Petits correctifs QLab et Patch.",
   "patch": {
     "from": [
       "0.7.2",
@@ -21,10 +21,11 @@
       "0.10.1",
       "0.11.0",
       "0.11.1",
-      "0.12.0"
+      "0.12.0",
+      "0.13.0"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.0-patch.zip",
-    "sha256": "3c61219f5a62585e3804facff1148702d18df446437e109df30e935c8279c856",
-    "size": 982368
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.1-patch.zip",
+    "sha256": "52ec78ffced3d7de1cf26ba54c7e6c0af28ea4293bc3c676467582cd2b24392b",
+    "size": 983631
   }
 }
