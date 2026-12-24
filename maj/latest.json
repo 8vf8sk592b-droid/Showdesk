@@ -1,7 +1,7 @@
 {
-  "version": "0.13.3",
+  "version": "0.13.4",
   "date": "2026-12-24",
-  "notes": "Ajouter une case : galerie par sections avec aperçus. Musique : lecteur, listes et fondus séparés (durée des fondus dans Paramètres). Page Show : crayon, menu des pages enregistrées, colonnes retirées. Corrections : ajout BetterTouchTool, numéro des boutons LiveProfessor, icônes.",
+  "notes": "Boutons redessinés. Appareil non joignable : « Offline » (détail dans Paramètres). HF masquée. Patch, console, page Show, QLab et Smaart simplifiés. Import de fiche : moins de lignes parasites, meilleur nom de groupe. LiveProfessor : noms des boutons. Page Show propre à chaque spectacle.",
   "patch": {
     "from": [
       "0.7.2",
@@ -24,10 +24,11 @@
       "0.12.0",
       "0.13.0",
       "0.13.1",
-      "0.13.2"
+      "0.13.2",
+      "0.13.3"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.3-patch.zip",
-    "sha256": "bf84e06a7b678a2146a0bf45bfb3b6fca54847674858b8654f0e6a8b0fc8cab9",
-    "size": 996102
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.4-patch.zip",
+    "sha256": "b2b6fd4552cf0191b494cb57d2222cc12bbcd59231ea7a0f0a1a53c2be380add",
+    "size": 1020520
   }
 }
