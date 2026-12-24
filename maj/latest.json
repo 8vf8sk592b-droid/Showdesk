@@ -1,7 +1,7 @@
 {
-  "version": "0.13.6",
+  "version": "0.13.7",
   "date": "2026-12-24",
-  "notes": "Import d'une fiche : les sources du patch sont posées sur le plan de scène (case à décocher), et la console citée dans la fiche est proposée sans jamais remplacer la tienne d'office. Plan : bouton « Placer le patch » et aperçu avant impression.",
+  "notes": "Corrections : les numéros de voie de la fiche sont gardés à l'import, plus rien n'est posé d'office sur le plan de scène, rouvrir un show depuis son fichier redonne aussi la page Show et la console, étiquettes du plan et fenêtre d'import plus lisibles, colonnes Source et Pied élargies.",
   "patch": {
     "from": [
       "0.7.2",
@@ -27,10 +27,11 @@
       "0.13.2",
       "0.13.3",
       "0.13.4",
-      "0.13.5"
+      "0.13.5",
+      "0.13.6"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.6-patch.zip",
-    "sha256": "9cd434c0f487734440f28cf8b5317dc4f7f3b4227b80429ec76c9c7305dd9331",
-    "size": 1024517
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.7-patch.zip",
+    "sha256": "2472f0ac9ac69b70c27488d8f28d6f9af5413f9685a931310d9f6f3e67a27777",
+    "size": 1024725
   }
 }
