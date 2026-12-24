@@ -1,7 +1,7 @@
 {
-  "version": "0.12.0",
-  "date": "2026-12-23",
-  "notes": "Micros et 48V, pastilles de couleur, DCA par tranche, plan de scène imprimable, conversion de showfile, timer, moniteur à personnaliser, réglages de tranche réparés",
+  "version": "0.13.0",
+  "date": "2026-12-24",
+  "notes": "Passer d'un spectacle à l'autre depuis le menu. Bouton Préparation / Spectacle retiré. BetterTouchTool se règle dans Paramètres, ses boutons s'ajoutent dans Show. Meilleure lisibilité (contrastes) et textes harmonisés.",
   "patch": {
     "from": [
       "0.7.2",
@@ -20,10 +20,11 @@
       "0.10.0",
       "0.10.1",
       "0.11.0",
-      "0.11.1"
+      "0.11.1",
+      "0.12.0"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.12.0-patch.zip",
-    "sha256": "6a17c001fcb81e8acb5e786b15e24cf0cc40a2b4c39354669374dea57cdb810c",
-    "size": 972569
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.0-patch.zip",
+    "sha256": "3c61219f5a62585e3804facff1148702d18df446437e109df30e935c8279c856",
+    "size": 982368
   }
 }
