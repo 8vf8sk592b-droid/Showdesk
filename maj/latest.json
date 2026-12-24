@@ -1,7 +1,7 @@
 {
-  "version": "0.13.4",
+  "version": "0.13.5",
   "date": "2026-12-24",
-  "notes": "Boutons redessinés. Appareil non joignable : « Offline » (détail dans Paramètres). HF masquée. Patch, console, page Show, QLab et Smaart simplifiés. Import de fiche : moins de lignes parasites, meilleur nom de groupe. LiveProfessor : noms des boutons. Page Show propre à chaque spectacle.",
+  "notes": "Un nouveau show démarre avec une console de préparation vide (une préparation par spectacle). Noms raccourcis : G/D et Jardin/Cour restent lisibles. Patch : boutons du haut proportionnés. Import : cotes de plan ignorées. Show : cases placées à la première place libre, boutons rapprochés. Plan : « Tout effacer » éloigné de « Imprimer ». « Enregistrer » réécrit le fichier de chaque show.",
   "patch": {
     "from": [
       "0.7.2",
@@ -25,10 +25,11 @@
       "0.13.0",
       "0.13.1",
       "0.13.2",
-      "0.13.3"
+      "0.13.3",
+      "0.13.4"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.4-patch.zip",
-    "sha256": "b2b6fd4552cf0191b494cb57d2222cc12bbcd59231ea7a0f0a1a53c2be380add",
-    "size": 1020520
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.5-patch.zip",
+    "sha256": "533a80cedf95da4e57c7dfa7ecb2442c48dc1e7f33ee8cd7fd4ebdb78a7a26b2",
+    "size": 1022240
   }
 }
