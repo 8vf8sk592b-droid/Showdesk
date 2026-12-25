@@ -1,7 +1,7 @@
 {
-  "version": "0.13.7",
-  "date": "2026-12-24",
-  "notes": "Corrections : les numéros de voie de la fiche sont gardés à l'import, plus rien n'est posé d'office sur le plan de scène, rouvrir un show depuis son fichier redonne aussi la page Show et la console, étiquettes du plan et fenêtre d'import plus lisibles, colonnes Source et Pied élargies.",
+  "version": "0.13.8",
+  "date": "2026-12-25",
+  "notes": "iPad : petites cases de la page Show lisibles, modification de la page et plan de scène utilisables en portrait, numéro de ligne du patch toujours visible, nom du show lisible. Nouveau : « Ouvrir un show… » dans le menu du show. Un fichier qui n'est pas un show est refusé avec un message clair.",
   "patch": {
     "from": [
       "0.7.2",
@@ -28,10 +28,11 @@
       "0.13.3",
       "0.13.4",
       "0.13.5",
-      "0.13.6"
+      "0.13.6",
+      "0.13.7"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.7-patch.zip",
-    "sha256": "2472f0ac9ac69b70c27488d8f28d6f9af5413f9685a931310d9f6f3e67a27777",
-    "size": 1024725
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.8-patch.zip",
+    "sha256": "0e409e3e2339c3628b0b7ee89f901fa421658be2a1439e5ab6bed67b0c54693b",
+    "size": 1014188
   }
 }
