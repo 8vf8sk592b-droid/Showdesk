@@ -1,7 +1,7 @@
 {
-  "version": "0.13.9",
+  "version": "0.14.0",
   "date": "2026-12-25",
-  "notes": "Petite animation des icônes et des boutons au survol ou à l'appui.",
+  "notes": "Mise en page pour téléphone. Page Show : des tuiles ne restent plus bloquées, dupliquer une case, fermer le panneau en modification, cases sans appareil grisées. Menu au survol sans recouvrir la page. Colonnes du patch ajustées. Menus qui se ferment en touchant ailleurs.",
   "patch": {
     "from": [
       "0.7.2",
@@ -30,10 +30,11 @@
       "0.13.5",
       "0.13.6",
       "0.13.7",
-      "0.13.8"
+      "0.13.8",
+      "0.13.9"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.13.9-patch.zip",
-    "sha256": "a70f99128149b2ab94e5f69320633df106bc7e3ed18be22c50b371edde7b50cc",
-    "size": 1029575
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.14.0-patch.zip",
+    "sha256": "cc84b83bb67801c761ccf588c2cb15eed3358b44b70d192ae45fffc5b49c5e83",
+    "size": 1024996
   }
 }
