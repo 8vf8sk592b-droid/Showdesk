@@ -1,7 +1,7 @@
 {
-  "version": "0.14.0",
-  "date": "2026-12-25",
-  "notes": "Mise en page pour téléphone. Page Show : des tuiles ne restent plus bloquées, dupliquer une case, fermer le panneau en modification, cases sans appareil grisées. Menu au survol sans recouvrir la page. Colonnes du patch ajustées. Menus qui se ferment en touchant ailleurs.",
+  "version": "0.15.0",
+  "date": "2026-12-26",
+  "notes": "Nouvelle télécommande iPad : Show (boutons modifiables) et Patch en lecture. Écran Moniteur revu. Tuiles de la page Show réglables par demi-case. Menu du show sur iPad. QLab spare : GO réparé et suivi des cues.",
   "patch": {
     "from": [
       "0.7.2",
@@ -31,10 +31,11 @@
       "0.13.6",
       "0.13.7",
       "0.13.8",
-      "0.13.9"
+      "0.13.9",
+      "0.14.0"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.14.0-patch.zip",
-    "sha256": "cc84b83bb67801c761ccf588c2cb15eed3358b44b70d192ae45fffc5b49c5e83",
-    "size": 1024996
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.15.0-patch.zip",
+    "sha256": "64e924b37ba9a6c7f1fe0e284991ac99c32cdd2f066d43ce0433a19838a0b192",
+    "size": 1043853
   }
 }
