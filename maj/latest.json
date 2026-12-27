@@ -1,7 +1,7 @@
 {
-  "version": "0.16.0",
+  "version": "0.16.1",
   "date": "2026-12-27",
-  "notes": "Corrections de fiabilité : envois console relus et confirmés, copies avant remplacement, conversions qui disent ce qui manque, lecture des fiches, mises à jour signées. Moniteur à tuiles et télécommande iPad.",
+  "notes": "Espacement des boutons égalisé (Patch, Companion, QLab, tranche).",
   "patch": {
     "from": [
       "0.7.2",
@@ -33,11 +33,12 @@
       "0.13.8",
       "0.13.9",
       "0.14.0",
-      "0.15.0"
+      "0.15.0",
+      "0.16.0"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.16.0-patch.zip",
-    "sha256": "c5b34189bc9943fd4f05fa4dcf39361d8b27e0d5d7017452a57dc0436a1eb259",
-    "size": 1115123,
-    "sig": "GfGFbmjqhMhO1caAgBf3SdIixyAU/AzPKaWC/hmRukoxDK7C73eJbjF0mo29YMeTIYz7XotVJ0/LUvzv33vAAA=="
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.16.1-patch.zip",
+    "sha256": "4187f30ea6f4248ab49d5e27709cb26181d8fc4540adf6eb7421268315ea7013",
+    "size": 1115334,
+    "sig": "GxvmWiuZ5GU3yBVFdtEgHbdDyVRD4NYsgy9I3c8xnahTMdTomE0utWN0eNTSNQzqKT3MGZoIc7O6YzirLBtnCA=="
   }
 }
