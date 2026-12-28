@@ -1,7 +1,7 @@
 {
-  "version": "0.16.1",
-  "date": "2026-12-27",
-  "notes": "Espacement des boutons égalisé (Patch, Companion, QLab, tranche).",
+  "version": "0.17.0",
+  "date": "2026-12-28",
+  "notes": "iPad : menu visuel des tuiles, groupe QLab, lecteur de musique, commandes BTT, retour à l'appui, rôle choisi depuis le Mac. Moniteur : tuiles qui s'écartent comme sur iPhone, barres de cue fluides. Nouvelle police, boutons avec icônes, mentions légales.",
   "patch": {
     "from": [
       "0.7.2",
@@ -34,11 +34,12 @@
       "0.13.9",
       "0.14.0",
       "0.15.0",
-      "0.16.0"
+      "0.16.0",
+      "0.16.1"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.16.1-patch.zip",
-    "sha256": "4187f30ea6f4248ab49d5e27709cb26181d8fc4540adf6eb7421268315ea7013",
-    "size": 1115334,
-    "sig": "GxvmWiuZ5GU3yBVFdtEgHbdDyVRD4NYsgy9I3c8xnahTMdTomE0utWN0eNTSNQzqKT3MGZoIc7O6YzirLBtnCA=="
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.17.0-patch.zip",
+    "sha256": "f06457efddcaca0cb9829282293933d0645bea7bb7bc97000884e1d076d157a9",
+    "size": 1121293,
+    "sig": "0qjJmQMsTeXs+n+TFK3FMDAbEp+83H6F6BJaVpwqjGGLJSrqe2kbDVHneN2oRAUMWCYwy7rt+Tgr0Q/o/HFVDA=="
   }
 }
