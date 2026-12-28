@@ -1,7 +1,7 @@
 {
-  "version": "0.17.0",
+  "version": "0.17.1",
   "date": "2026-12-28",
-  "notes": "iPad : menu visuel des tuiles, groupe QLab, lecteur de musique, commandes BTT, retour à l'appui, rôle choisi depuis le Mac. Moniteur : tuiles qui s'écartent comme sur iPhone, barres de cue fluides. Nouvelle police, boutons avec icônes, mentions légales.",
+  "notes": "Shows récents : nom et date centrés.",
   "patch": {
     "from": [
       "0.7.2",
@@ -35,11 +35,12 @@
       "0.14.0",
       "0.15.0",
       "0.16.0",
-      "0.16.1"
+      "0.16.1",
+      "0.17.0"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.17.0-patch.zip",
-    "sha256": "f06457efddcaca0cb9829282293933d0645bea7bb7bc97000884e1d076d157a9",
-    "size": 1121293,
-    "sig": "0qjJmQMsTeXs+n+TFK3FMDAbEp+83H6F6BJaVpwqjGGLJSrqe2kbDVHneN2oRAUMWCYwy7rt+Tgr0Q/o/HFVDA=="
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/showdesk/main/maj/Showdesk-0.17.1-patch.zip",
+    "sha256": "33932d4010e3607aef1eb89ffe9528af81ddb33c274c162dbb06ae580a9f1ed8",
+    "size": 1121296,
+    "sig": "mt9fg3MwDiCjyRW7sbfN4FJJ4pLfjkFOklCam+6zypQBAtVpvUUbOperF97sejGumneYNbJJEyZdlJmgDWIuBA=="
   }
 }
